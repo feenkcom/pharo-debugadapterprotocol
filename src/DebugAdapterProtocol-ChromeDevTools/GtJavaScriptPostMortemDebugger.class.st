@@ -1,48 +1,48 @@
 Class {
-	#name : 'GtJavaScriptPostMortemDebugger',
-	#superclass : 'Object',
+	#name : #GtJavaScriptPostMortemDebugger,
+	#superclass : #Object,
 	#instVars : [
 		'exception',
 		'session',
 		'stackFrames',
 		'frameRegex'
 	],
-	#category : 'DebugAdapterProtocol-ChromeDevTools'
+	#category : #'DebugAdapterProtocol-ChromeDevTools'
 }
 
-{ #category : 'accessing' }
+{ #category : #accessing }
 GtJavaScriptPostMortemDebugger >> application [
 
 	^ exception application
 ]
 
-{ #category : 'accessing' }
+{ #category : #accessing }
 GtJavaScriptPostMortemDebugger >> exception [
 
 	^ exception
 ]
 
-{ #category : 'accessing' }
+{ #category : #accessing }
 GtJavaScriptPostMortemDebugger >> exception: anObject [
 
 	exception := anObject
 ]
 
-{ #category : 'initialization' }
+{ #category : #initialization }
 GtJavaScriptPostMortemDebugger >> initialize [
 
 	super initialize.
 	frameRegex := '\s+at.+\(([^:]+)\:(\d+)\:(\d+)\)' asRegexIgnoringCase.
 ]
 
-{ #category : 'accessing' }
+{ #category : #accessing }
 GtJavaScriptPostMortemDebugger >> sourceStyler [
 	"Answer the styler used by the source code editor for this exception"
 
 	^ JSParser gtStyler
 ]
 
-{ #category : 'private' }
+{ #category : #private }
 GtJavaScriptPostMortemDebugger >> stackFrameFromLine: aString ordinal: ordinal [
 	"Answer a frame if the supplied string contains a valid file and line number, or nil"
 	<return: #GtPythonPostMortemStackFrame or: nil>
@@ -64,7 +64,7 @@ GtJavaScriptPostMortemDebugger >> stackFrameFromLine: aString ordinal: ordinal [
 
 ]
 
-{ #category : 'accessing' }
+{ #category : #accessing }
 GtJavaScriptPostMortemDebugger >> stackFrames [
 	"Answer a ordered collection of stack frames.
 	This is called many times by the debugger, so cache"
@@ -81,14 +81,14 @@ GtJavaScriptPostMortemDebugger >> stackFrames [
 
 ]
 
-{ #category : 'accessing' }
+{ #category : #accessing }
 GtJavaScriptPostMortemDebugger >> stderr [
 	"Answer the stderr for the receiver's process."
 
 	^ self application stderr
 ]
 
-{ #category : 'accessing' }
+{ #category : #accessing }
 GtJavaScriptPostMortemDebugger >> stdout [
 	"Answer the stdout for the receiver's process."
 

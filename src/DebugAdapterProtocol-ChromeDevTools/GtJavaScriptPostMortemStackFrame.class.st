@@ -1,6 +1,6 @@
 Class {
-	#name : 'GtJavaScriptPostMortemStackFrame',
-	#superclass : 'Object',
+	#name : #GtJavaScriptPostMortemStackFrame,
+	#superclass : #Object,
 	#instVars : [
 		'ordinal',
 		'displayString',
@@ -9,82 +9,82 @@ Class {
 		'line',
 		'column'
 	],
-	#category : 'DebugAdapterProtocol-ChromeDevTools'
+	#category : #'DebugAdapterProtocol-ChromeDevTools'
 }
 
-{ #category : 'accessing' }
+{ #category : #accessing }
 GtJavaScriptPostMortemStackFrame >> column [
 
 	^ column
 ]
 
-{ #category : 'accessing' }
+{ #category : #accessing }
 GtJavaScriptPostMortemStackFrame >> column: anObject [
 
 	column := anObject
 ]
 
-{ #category : 'accessing' }
+{ #category : #accessing }
 GtJavaScriptPostMortemStackFrame >> displayString [
 
 	^ displayString
 ]
 
-{ #category : 'accessing' }
+{ #category : #accessing }
 GtJavaScriptPostMortemStackFrame >> displayString: anObject [
 
 	displayString := anObject
 ]
 
-{ #category : 'accessing' }
+{ #category : #accessing }
 GtJavaScriptPostMortemStackFrame >> exception [
 
 	^ exception
 ]
 
-{ #category : 'accessing' }
+{ #category : #accessing }
 GtJavaScriptPostMortemStackFrame >> exception: anObject [
 
 	exception := anObject
 ]
 
-{ #category : 'accessing' }
+{ #category : #accessing }
 GtJavaScriptPostMortemStackFrame >> file [
 
 	^ file
 ]
 
-{ #category : 'accessing' }
+{ #category : #accessing }
 GtJavaScriptPostMortemStackFrame >> file: anObject [
 
 	file := anObject
 ]
 
-{ #category : 'accessing' }
+{ #category : #accessing }
 GtJavaScriptPostMortemStackFrame >> line [
 
 	^ line
 ]
 
-{ #category : 'accessing' }
+{ #category : #accessing }
 GtJavaScriptPostMortemStackFrame >> line: anObject [
 
 	line := anObject
 ]
 
-{ #category : 'accessing' }
+{ #category : #accessing }
 GtJavaScriptPostMortemStackFrame >> ordinal [
 
 	^ ordinal
 ]
 
-{ #category : 'accessing' }
+{ #category : #accessing }
 GtJavaScriptPostMortemStackFrame >> ordinal: anObject [
 
 	ordinal := anObject
 ]
 
-{ #category : 'printing' }
+{ #category : #printing }
 GtJavaScriptPostMortemStackFrame >> printOn: aStream [
 
 	displayString
@@ -92,7 +92,7 @@ GtJavaScriptPostMortemStackFrame >> printOn: aStream [
 		ifNotNil: [ aStream << displayString ]
 ]
 
-{ #category : 'accessing' }
+{ #category : #accessing }
 GtJavaScriptPostMortemStackFrame >> sourceText [
 	| source text indexes lineNumber |
 

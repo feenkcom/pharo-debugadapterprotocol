@@ -1,6 +1,6 @@
-Extension { #name : 'PharoLinkRemoteError' }
+Extension { #name : #PharoLinkRemoteError }
 
-{ #category : '*DebugAdapterProtocol-ChromeDevTools' }
+{ #category : #'*DebugAdapterProtocol-ChromeDevTools' }
 PharoLinkRemoteError >> debuggerClient [
 
 	^ self application debuggerClientFor: self
