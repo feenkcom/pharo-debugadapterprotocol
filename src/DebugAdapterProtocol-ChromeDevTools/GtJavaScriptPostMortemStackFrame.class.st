@@ -9,7 +9,7 @@ Class {
 		'line',
 		'column'
 	],
-	#category : 'DebugAdapterProtocol-ChromeDevTools'
+	#category : #'DebugAdapterProtocol-ChromeDevTools'
 }
 
 { #category : #accessing }

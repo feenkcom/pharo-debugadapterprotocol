@@ -7,7 +7,7 @@ Class {
 		'stackFrames',
 		'frameRegex'
 	],
-	#category : 'DebugAdapterProtocol-ChromeDevTools'
+	#category : #'DebugAdapterProtocol-ChromeDevTools'
 }
 
 { #category : #accessing }

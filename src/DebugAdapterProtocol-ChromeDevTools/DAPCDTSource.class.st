@@ -26,5 +26,5 @@ DAPCDTSource >> locationDictionary: anObject [
 { #category : #accessing }
 DAPCDTSource >> sourceCode [ 
 
-	^ sourceCode ifNil: [ sourceCode := client scriptSourceFor: (locationDictionary at: #scriptId) ]
+	^ sourceCode ifNil: [ sourceCode := client scriptSourceFor: (locationDictionary at: 'scriptId') ]
 ]
