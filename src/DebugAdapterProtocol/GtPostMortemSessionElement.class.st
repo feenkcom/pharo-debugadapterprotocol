@@ -1,5 +1,5 @@
 "
-GtPostMortemSessionElement is the UI component that displays a {{gtClass::GtPostMortemSession}}.  See {{gtClass::GtPostMortemSession}} for the intention and use behind it.
+GtPostMortemSessionElement is the UI component that displays a {{gtClass:GtPostMortemSession}}.  See {{gtClass:GtPostMortemSession}} for the intention and use behind it.
 "
 Class {
 	#name : #GtPostMortemSessionElement,
